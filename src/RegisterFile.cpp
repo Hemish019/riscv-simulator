@@ -1,4 +1,4 @@
-#include "RegisterFile.h"
+#include "../include/RegisterFile.h"
 #include <iostream>
 
 RegisterFile:: RegisterFile(){
